@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RawBlock</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Work+Sans:wght@400;600&family=Space+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-brand">RAWBLOCK</div>
+            <ul class="nav-links">
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#work">WORK</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>UNAPOLOGETIC DESIGN</h1>
+            <p>Brutalism as a design language. No polish. No shadows. Just raw structure.</p>
+            <div class="button-group">
+                <button class="btn-primary">GET STARTED</button>
+                <button class="btn-secondary">LEARN MORE</button>
+            </div>
+        </section>
+
+        <section id="about" class="section-inverted">
+            <div class="container">
+                <h2>WHAT IS RAWBLOCK?</h2>
+                <p>RawBlock is an anti-design system that strips interfaces down to their structural bones. Built for experimental portfolios and avant-garde art sites, it embraces thick borders, system-level aesthetics, and the raw power of black-on-white.</p>
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>NO SHADOWS</h3>
+                        <p>Visual hierarchy through border weight and scale contrast only.</p>
+                    </div>
+                    <div class="card">
+                        <h3>THICK BORDERS</h3>
+                        <p>3-5px borders replace shadows as the primary visual organizer.</p>
+                    </div>
+                    <div class="card elevated">
+                        <h3>ZERO RADIUS</h3>
+                        <p>Sharp edges everywhere. No rounded corners. Ever.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="work">
+            <div class="container">
+                <h2>COMPONENTS</h2>
+                <div class="component-showcase">
+                    <div class="showcase-item">
+                        <h4>BUTTONS</h4>
+                        <div class="button-group">
+                            <button class="btn-primary">PRIMARY</button>
+                            <button class="btn-secondary">SECONDARY</button>
+                            <button class="btn-ghost">GHOST</button>
+                            <button class="btn-destructive">DESTRUCTIVE</button>
+                        </div>
+                    </div>
+
+                    <div class="showcase-item">
+                        <h4>INPUTS</h4>
+                        <div class="input-group">
+                            <label>EMAIL ADDRESS</label>
+                            <input type="email" placeholder="your@email.com">
+                            <span class="helper-text">We'll never share your email.</span>
+                        </div>
+                    </div>
+
+                    <div class="showcase-item">
+                        <h4>CHIPS</h4>
+                        <div class="chip-group">
+                            <span class="chip-filter active">DESIGN</span>
+                            <span class="chip-filter">CODE</span>
+                            <span class="chip-filter">ART</span>
+                            <span class="chip-status-active">ACTIVE</span>
+                            <span class="chip-status-warning">WARNING</span>
+                            <span class="chip-status-error">ERROR</span>
+                        </div>
+                    </div>
+
+                    <div class="showcase-item">
+                        <h4>CHECKBOXES & RADIO</h4>
+                        <div class="form-controls">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span>Accept terms</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                <span>Subscribe to newsletter</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="option" checked>
+                                <span>Option A</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="option">
+                                <span>Option B</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-inverted">
+            <div class="container">
+                <h2>GET IN TOUCH</h2>
+                <form class="contact-form">
+                    <div class="input-group">
+                        <label>NAME</label>
+                        <input type="text" placeholder="Your name">
+                    </div>
+                    <div class="input-group">
+                        <label>EMAIL</label>
+                        <input type="email" placeholder="your@email.com">
+                    </div>
+                    <div class="input-group">
+                        <label>MESSAGE</label>
+                        <textarea rows="5" placeholder="Your message"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-large">SEND MESSAGE</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 RAWBLOCK. NO RIGHTS RESERVED.</p>
+            <ul class="footer-links">
+                <li><a href="#">GITHUB</a></li>
+                <li><a href="#">TWITTER</a></li>
+                <li><a href="#">DRIBBBLE</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
